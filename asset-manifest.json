@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/library-management/static/css/main.f905bb91.css",
+    "main.js": "/library-management/static/js/main.b64782a2.js",
+    "index.html": "/library-management/index.html",
+    "main.f905bb91.css.map": "/library-management/static/css/main.f905bb91.css.map",
+    "main.b64782a2.js.map": "/library-management/static/js/main.b64782a2.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f905bb91.css",
+    "static/js/main.b64782a2.js"
+  ]
+}
